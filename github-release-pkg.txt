@@ -97,3 +97,7 @@ https://gh-proxy.com/https://github.com/testerxydw/github-release-pkg-url/releas
 https://gh-proxy.com/https://github.com/testerxydw/github-release-pkg-url/releases/download/v5.12.2-2/com.xydw.workbuddy_5.12.2-1_amd64.deb
 # 2026-12-01 04:42 WorkBuddy CN 5.12.2-1 (arm64)
 https://gh-proxy.com/https://github.com/testerxydw/github-release-pkg-url/releases/download/v5.12.2-2/com.xydw.workbuddy_5.12.2-1_arm64.deb
+# 2026-12-04 01:50 WorkBuddy CN 5.12.3-1 (amd64)
+https://gh-proxy.com/https://github.com/testerxydw/github-release-pkg-url/releases/download/v5.12.3-1/com.xydw.workbuddy_5.12.3-1_amd64.deb
+# 2026-12-04 01:49 WorkBuddy CN 5.12.3-1 (arm64)
+https://gh-proxy.com/https://github.com/testerxydw/github-release-pkg-url/releases/download/v5.12.3-1/com.xydw.workbuddy_5.12.3-1_arm64.deb
